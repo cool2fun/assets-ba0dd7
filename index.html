@@ -4,6 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
   <title>Runner</title>
+  <script>
+    window.fileMergerConfig = {
+      files: [{ name: "spacerunner_release.data.unityweb", parts: 3 }],
+      basePath: "Build/",
+      debug: false
+    };
+  </script>
+  <script src="merge.js"></script>
   <style>
     *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}#gameContainer{width:100%;height:100%}canvas{width:100%;height:100%;display:block}#loader{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#000}.logo{max-width:min(90vw,960px);max-height:68vh}.progress{display:none;width:min(50vw,420px);height:12px;margin-top:18px;border:1px solid #fff}.progress .full{height:100%;width:100%;background:#fff;transform:scaleX(0);transform-origin:left}
   </style>
